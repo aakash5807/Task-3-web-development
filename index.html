@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DevHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">DevHub Learning App</h1>
+
+<div class="container">
+
+  <!-- Slider -->
+  <div class="card">
+    <img id="slider" src="https://picsum.photos/600/300?1">
+    <div class="btn-group">
+      <button onclick="prev()">Prev</button>
+      <button onclick="next()">Next</button>
+    </div>
+  </div>
+
+  <!-- Quiz -->
+  <div class="card">
+    <h2>Quick Quiz</h2>
+    <p id="question"></p>
+    <div id="options"></div>
+    <p id="score"></p>
+  </div>
+
+  <!-- API -->
+  <div class="card">
+    <h2>Random Joke</h2>
+    <button onclick="getJoke()">Get Joke</button>
+    <p id="joke"></p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
